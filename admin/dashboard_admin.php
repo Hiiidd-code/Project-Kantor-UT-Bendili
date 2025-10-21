@@ -1,6 +1,6 @@
 <?php
 session_start();
-if (!isset($_SESSION['role']) || $_SESSION['role'] != 'admin') {
+if (!isset($_SESSION['status']) || $_SESSION['status'] != 'admin') {
   header("Location: ../login.php");
   exit();
 }

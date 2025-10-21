@@ -28,7 +28,7 @@ $result = mysqli_query($conn, "SELECT * FROM informasi ORDER BY id_info DESC");
       <td><?= $row['tanggal']; ?></td>
       <td><?= $row['dibuat_oleh']; ?></td>
     </tr>
-    <?php } ?>
+    <?php } ?>,
   </table>
 </body>
 </html>

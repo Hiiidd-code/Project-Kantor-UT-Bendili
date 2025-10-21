@@ -7,7 +7,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
   $isi = $_POST['isi'];
   $admin = $_SESSION['username'];
 
-  $sql = "INSERT INTO informasi (judul, isi_info, dibuat_oleh) VALUES ('$judul', '$isi_info', '$admin')";
+  $sql = "INSERT INTO informasi (judul, isi_info, dibuat_oleh) VALUES ('$judul', '$isi', '$admin')";
   if (mysqli_query($conn, $sql)) {
     echo "<script>alert('Informasi berhasil ditambahkan');window.location='view_info.php';</script>";
   } else {
